@@ -33,6 +33,10 @@ Write to `<drop folder>/<source-id>/`:
 - [Game definition](https://github.com/caneva20/factory-planner/blob/master/docs/game-definitions.md): items, machines, recipes, icons
 - [JSON Schemas](https://github.com/caneva20/factory-planner/tree/master/docs/schemas)
 
+## Releases
+
+Keep [CHANGELOG.md](CHANGELOG.md) current under `Unreleased`. To release, move its entries under the new version, then run `gh release create <tag> <files> --notes "$(scripts/release-notes.sh <tag>)"`.
+
 ## AI skills
 
 - [`create-extractor`](skills/create-extractor/SKILL.md): build a new extractor.
